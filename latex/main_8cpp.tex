@@ -1,0 +1,34 @@
+\doxysection{main.\+cpp File Reference}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Главный модуль программы для детектирования контуров  
+
+
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$opencv2/\+opencv.\+hpp$>$}\newline
+{\ttfamily \+\#include "{}contour.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{main_8cpp_a39c12f0d13eb60c3a84bee0e6b6fae93}\label{main_8cpp_a39c12f0d13eb60c3a84bee0e6b6fae93} 
+std::\+vector$<$ std::\+vector$<$ cv::\+\+Point $>$ $>$ {\bfseries find\+All\+Contours} (const cv::\+\+Mat \&image)
+\item 
+\Hypertarget{main_8cpp_a069f42636ec7feca50799e4c8a1d2f03}\label{main_8cpp_a069f42636ec7feca50799e4c8a1d2f03} 
+std::\+vector$<$ std::\+vector$<$ cv::\+\+Point $>$ $>$ {\bfseries find\+Filtered\+Contours} (const cv::\+\+Mat \&image)
+\item 
+\Hypertarget{main_8cpp_a3c04138a5bfe5d72780bb7e82a18e627}\label{main_8cpp_a3c04138a5bfe5d72780bb7e82a18e627} 
+int {\bfseries main} (int argc, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}argv)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Главный модуль программы для детектирования контуров 
+
+\begin{DoxyAuthor}{Author}
+Ваше Имя 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+2025
+\end{DoxyDate}
+Программа загружает изображение в формате TIFF, выполняет нормализацию, детектирование границ алгоритмом Канни и отображает результаты. 

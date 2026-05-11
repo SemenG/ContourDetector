@@ -1,0 +1,4 @@
+C:/Users/User/source/repos/ContourDetector/out/build/x64-Debug/CMakeFiles/ContourDetector.dir
+C:/Users/User/source/repos/ContourDetector/out/build/x64-Debug/CMakeFiles/quality.dir
+C:/Users/User/source/repos/ContourDetector/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/User/source/repos/ContourDetector/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

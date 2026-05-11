@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['laplace_5foperator_2emarkdown_0',['laplace_operator.markdown',['https://docs.opencv.org/4.12.0/dd/d41/laplace__operator_8markdown.html',1,'']]],
+  ['launching_5fviz_2emarkdown_1',['launching_viz.markdown',['https://docs.opencv.org/4.12.0/df/da1/launching__viz_8markdown.html',1,'']]],
+  ['layer_2edetails_2ehpp_2',['layer.details.hpp',['https://docs.opencv.org/4.12.0/df/d8c/layer_8details_8hpp.html',1,'']]],
+  ['layer_2ehpp_3',['layer.hpp',['https://docs.opencv.org/4.12.0/d4/db0/layer_8hpp.html',1,'']]],
+  ['limits_2ehpp_4',['limits.hpp',['https://docs.opencv.org/4.12.0/d7/d42/modules_2core_2include_2opencv2_2core_2cuda_2limits_8hpp.html',1,'(Global Namespace)'],['https://docs.opencv.org/4.12.0/dc/d46/contrib_2modules_2cudev_2include_2opencv2_2cudev_2util_2limits_8hpp.html',1,'(Global Namespace)']]],
+  ['line_5fdescriptor_2ehpp_5',['line_descriptor.hpp',['https://docs.opencv.org/4.12.0/df/d4a/line__descriptor_8hpp.html',1,'']]],
+  ['linear_5findex_2eh_6',['linear_index.h',['https://docs.opencv.org/4.12.0/dd/d0d/linear__index_8h.html',1,'']]],
+  ['linemod_2ehpp_7',['linemod.hpp',['https://docs.opencv.org/4.12.0/d7/d7a/linemod_8hpp.html',1,'']]],
+  ['linux_5feclipse_2emarkdown_8',['linux_eclipse.markdown',['https://docs.opencv.org/4.12.0/da/d37/linux__eclipse_8markdown.html',1,'']]],
+  ['linux_5fgcc_5fcmake_2emarkdown_9',['linux_gcc_cmake.markdown',['https://docs.opencv.org/4.12.0/df/dc3/linux__gcc__cmake_8markdown.html',1,'']]],
+  ['linux_5finstall_2emarkdown_10',['linux_install.markdown',['https://docs.opencv.org/4.12.0/d7/d12/linux__install_8markdown.html',1,'']]],
+  ['llapi_2eh_11',['llapi.h',['https://docs.opencv.org/4.12.0/dd/df3/llapi_8h.html',1,'']]],
+  ['load_5fsave_5fimage_2emarkdown_12',['load_save_image.markdown',['https://docs.opencv.org/4.12.0/d2/d4f/load__save__image_8markdown.html',1,'']]],
+  ['lock_2eprivate_2ehpp_13',['lock.private.hpp',['https://docs.opencv.org/4.12.0/d2/d1a/lock_8private_8hpp.html',1,'']]],
+  ['log_2ehpp_14',['log.hpp',['https://docs.opencv.org/4.12.0/d4/d3d/log_8hpp.html',1,'']]],
+  ['logger_2edefines_2ehpp_15',['logger.defines.hpp',['https://docs.opencv.org/4.12.0/df/dc4/logger_8defines_8hpp.html',1,'']]],
+  ['logger_2eh_16',['logger.h',['https://docs.opencv.org/4.12.0/d1/d8c/logger_8h.html',1,'']]],
+  ['logger_2ehpp_17',['logger.hpp',['https://docs.opencv.org/4.12.0/d6/da3/logger_8hpp.html',1,'']]],
+  ['logtag_2ehpp_18',['logtag.hpp',['https://docs.opencv.org/4.12.0/d5/d77/logtag_8hpp.html',1,'']]],
+  ['lsc_2ehpp_19',['lsc.hpp',['https://docs.opencv.org/4.12.0/da/d29/lsc_8hpp.html',1,'']]],
+  ['lsh_5findex_2eh_20',['lsh_index.h',['https://docs.opencv.org/4.12.0/dd/d79/lsh__index_8h.html',1,'']]],
+  ['lsh_5ftable_2eh_21',['lsh_table.h',['https://docs.opencv.org/4.12.0/d6/db3/lsh__table_8h.html',1,'']]],
+  ['lut_2ehpp_22',['lut.hpp',['https://docs.opencv.org/4.12.0/d7/d32/lut_8hpp.html',1,'']]]
+];

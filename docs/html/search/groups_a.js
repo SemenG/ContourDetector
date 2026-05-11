@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['g_20api_20core_20functionality_0',['G-API Core functionality',['https://docs.opencv.org/4.12.0/df/d1f/group__gapi__core.html',1,'']]],
+  ['g_20api_20data_20types_1',['G-API Data Types',['https://docs.opencv.org/4.12.0/db/df1/group__gapi__data__objects.html',1,'']]],
+  ['g_20api_20drawing_20and_20composition_20functionality_2',['G-API Drawing and composition functionality',['https://docs.opencv.org/4.12.0/df/de4/group__gapi__draw.html',1,'']]],
+  ['g_20api_20framework_3',['G-API framework',['https://docs.opencv.org/4.12.0/d7/d0d/group__gapi.html',1,'']]],
+  ['g_20api_20graph_20compilation_20arguments_4',['G-API Graph Compilation Arguments',['https://docs.opencv.org/4.12.0/d9/d29/group__gapi__compile__args.html',1,'']]],
+  ['g_20api_20image_20processing_20functionality_5',['G-API Image processing functionality',['https://docs.opencv.org/4.12.0/d2/d00/group__gapi__imgproc.html',1,'']]],
+  ['g_20api_20main_20classes_6',['G-API Main Classes',['https://docs.opencv.org/4.12.0/d8/dd0/group__gapi__main__classes.html',1,'']]],
+  ['g_20api_20metadata_20descriptors_7',['G-API Metadata Descriptors',['https://docs.opencv.org/4.12.0/d3/d0c/group__gapi__meta__args.html',1,'']]],
+  ['g_20api_20standard_20backends_8',['G-API Standard Backends',['https://docs.opencv.org/4.12.0/dc/d1c/group__gapi__std__backends.html',1,'']]],
+  ['geometric_20image_20transformations_9',['Geometric Image Transformations',['https://docs.opencv.org/4.12.0/da/d54/group__imgproc__transform.html',1,'']]],
+  ['gesture_20recognition_10',['Gesture Recognition',['https://docs.opencv.org/4.12.0/d9/db7/group__datasets__gr.html',1,'']]],
+  ['global_20motion_20estimation_11',['Global Motion Estimation',['https://docs.opencv.org/4.12.0/d4/d2c/group__videostab__motion.html',1,'']]],
+  ['glue_12',['iOS glue',['https://docs.opencv.org/4.12.0/d2/d92/group__imgcodecs__ios.html',1,'']]],
+  ['glue_20for_20video_20i_20o_13',['glue for video I O',['https://docs.opencv.org/4.12.0/d5/d26/group__videoio__ios.html',1,'iOS glue for video I/O'],['https://docs.opencv.org/4.12.0/dd/d01/group__videoio__winrt.html',1,'WinRT glue for video I/O']]],
+  ['graph_20api_3a_20converting_20image_20from_20one_20color_20space_20to_20another_14',['Graph API: Converting image from one color space to another',['https://docs.opencv.org/4.12.0/dc/d38/group__gapi__colorconvert.html',1,'']]],
+  ['graph_20api_3a_20image_20and_20channel_20composition_20functions_15',['Graph API: Image and channel composition functions',['https://docs.opencv.org/4.12.0/d6/d91/group__gapi__transform.html',1,'']]],
+  ['graph_20api_3a_20image_20filters_16',['Graph API: Image filters',['https://docs.opencv.org/4.12.0/da/dc5/group__gapi__filters.html',1,'']]],
+  ['graph_20api_3a_20math_20operations_17',['Graph API: Math operations',['https://docs.opencv.org/4.12.0/da/dd3/group__gapi__math.html',1,'']]],
+  ['graph_20api_3a_20operations_20on_20matrices_18',['Graph API: Operations on matrices',['https://docs.opencv.org/4.12.0/d0/d86/group__gapi__matrixop.html',1,'']]],
+  ['graph_20api_3a_20pixelwise_20operations_19',['Graph API: Pixelwise operations',['https://docs.opencv.org/4.12.0/d1/db2/group__gapi__pixelwise.html',1,'']]],
+  ['graph_20compilation_20arguments_20',['G-API Graph Compilation Arguments',['https://docs.opencv.org/4.12.0/d9/d29/group__gapi__compile__args.html',1,'']]],
+  ['gui_21',['High-level GUI',['https://docs.opencv.org/4.12.0/d7/dfc/group__highgui.html',1,'']]],
+  ['gui_20for_20interactive_20visual_20debugging_20of_20computer_20vision_20programs_22',['GUI for Interactive Visual Debugging of Computer Vision Programs',['https://docs.opencv.org/4.12.0/df/dff/group__cvv.html',1,'']]]
+];

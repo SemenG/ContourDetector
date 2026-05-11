@@ -1,0 +1,4 @@
+C:/Users/User/source/repos/ContourDetector/build/CMakeFiles/ContourDetector.dir
+C:/Users/User/source/repos/ContourDetector/build/CMakeFiles/quality.dir
+C:/Users/User/source/repos/ContourDetector/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/User/source/repos/ContourDetector/build/CMakeFiles/ZERO_CHECK.dir

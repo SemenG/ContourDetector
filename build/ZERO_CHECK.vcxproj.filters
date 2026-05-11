@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\User\source\repos\ContourDetector\build\CMakeFiles\83e14463154c4a6aee869426fa9ec2b6\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F21D5673-0517-346A-A842-81E054B0A49A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

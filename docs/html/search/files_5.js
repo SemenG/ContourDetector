@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['back_5fprojection_2emarkdown_0',['back_projection.markdown',['https://docs.opencv.org/4.12.0/d5/dbb/back__projection_8markdown.html',1,'']]],
+  ['background_5fsegm_2ehpp_1',['background_segm.hpp',['https://docs.opencv.org/4.12.0/db/d73/background__segm_8hpp.html',1,'']]],
+  ['background_5fsubtraction_2emarkdown_2',['background_subtraction.markdown',['https://docs.opencv.org/4.12.0/d1/d6d/background__subtraction_8markdown.html',1,'']]],
+  ['base_2ehpp_3',['base.hpp',['https://docs.opencv.org/4.12.0/dd/d3c/base_8hpp.html',1,'']]],
+  ['basic_5fgeometric_5fdrawing_2emarkdown_4',['basic_geometric_drawing.markdown',['https://docs.opencv.org/4.12.0/d8/d61/basic__geometric__drawing_8markdown.html',1,'']]],
+  ['basic_5flinear_5ftransform_2emarkdown_5',['basic_linear_transform.markdown',['https://docs.opencv.org/4.12.0/dc/d16/basic__linear__transform_8markdown.html',1,'']]],
+  ['bgsegm_2ehpp_6',['bgsegm.hpp',['https://docs.opencv.org/4.12.0/d2/dce/bgsegm_8hpp.html',1,'']]],
+  ['bgsegm_5fbg_5fsubtraction_2emarkdown_7',['bgsegm_bg_subtraction.markdown',['https://docs.opencv.org/4.12.0/d3/ddf/bgsegm__bg__subtraction_8markdown.html',1,'']]],
+  ['bif_2ehpp_8',['bif.hpp',['https://docs.opencv.org/4.12.0/d3/db4/bif_8hpp.html',1,'']]],
+  ['binary_5ffunc_2ehpp_9',['binary_func.hpp',['https://docs.opencv.org/4.12.0/d3/d3c/binary__func_8hpp.html',1,'']]],
+  ['binary_5fop_2ehpp_10',['binary_op.hpp',['https://docs.opencv.org/4.12.0/d7/d8d/binary__op_8hpp.html',1,'']]],
+  ['bindings_5futils_2ehpp_11',['bindings_utils.hpp',['https://docs.opencv.org/4.12.0/de/d78/bindings__utils_8hpp.html',1,'']]],
+  ['bioinspired_2ehpp_12',['bioinspired.hpp',['https://docs.opencv.org/4.12.0/d4/d64/bioinspired_2bioinspired_8hpp.html',1,'(Global Namespace)'],['https://docs.opencv.org/4.12.0/d2/dfa/bioinspired_8hpp.html',1,'(Global Namespace)']]],
+  ['blenders_2ehpp_13',['blenders.hpp',['https://docs.opencv.org/4.12.0/d9/d88/blenders_8hpp.html',1,'']]],
+  ['block_2ehpp_14',['block.hpp',['https://docs.opencv.org/4.12.0/d3/d30/modules_2core_2include_2opencv2_2core_2cuda_2block_8hpp.html',1,'(Global Namespace)'],['https://docs.opencv.org/4.12.0/d4/db0/contrib_2modules_2cudev_2include_2opencv2_2cudev_2block_2block_8hpp.html',1,'(Global Namespace)']]],
+  ['block_5fmean_5fhash_2ehpp_15',['block_mean_hash.hpp',['https://docs.opencv.org/4.12.0/d8/d87/block__mean__hash_8hpp.html',1,'']]],
+  ['bm3d_5fimage_5fdenoising_2ehpp_16',['bm3d_image_denoising.hpp',['https://docs.opencv.org/4.12.0/dd/dd5/bm3d__image__denoising_8hpp.html',1,'']]],
+  ['border_5finterpolate_2ehpp_17',['border_interpolate.hpp',['https://docs.opencv.org/4.12.0/d5/dd1/border__interpolate_8hpp.html',1,'']]],
+  ['bounding_5frects_5fcircles_2emarkdown_18',['bounding_rects_circles.markdown',['https://docs.opencv.org/4.12.0/d9/d5b/bounding__rects__circles_8markdown.html',1,'']]],
+  ['bounding_5frotated_5fellipses_2emarkdown_19',['bounding_rotated_ellipses.markdown',['https://docs.opencv.org/4.12.0/dd/d8b/bounding__rotated__ellipses_8markdown.html',1,'']]],
+  ['brightedges_2ehpp_20',['brightedges.hpp',['https://docs.opencv.org/4.12.0/d8/dc5/brightedges_8hpp.html',1,'']]],
+  ['buffer_5farea_2eprivate_2ehpp_21',['buffer_area.private.hpp',['https://docs.opencv.org/4.12.0/dc/d4a/buffer__area_8private_8hpp.html',1,'']]],
+  ['bufferpool_2ehpp_22',['bufferpool.hpp',['https://docs.opencv.org/4.12.0/df/d28/bufferpool_8hpp.html',1,'']]],
+  ['building_5ftegra_5fcuda_2emarkdown_23',['building_tegra_cuda.markdown',['https://docs.opencv.org/4.12.0/d7/d04/building__tegra__cuda_8markdown.html',1,'']]]
+];

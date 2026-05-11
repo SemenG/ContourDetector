@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['mat_0',['MAT',['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aaf0c2c0ca864067cc6e21a7ea2c1b1fdd',1,'MAT(Global Namespace)'],['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aaf0c2c0ca864067cc6e21a7ea2c1b1fdd',1,'MAT(Global Namespace)'],['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aaf0c2c0ca864067cc6e21a7ea2c1b1fdd',1,'MAT(Global Namespace)']]],
+  ['mat_5fvector_1',['MAT_VECTOR',['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aac4f6db46662589f21d34d4abafdf8fb7',1,'MAT_VECTOR(Global Namespace)'],['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aac4f6db46662589f21d34d4abafdf8fb7',1,'MAT_VECTOR(Global Namespace)'],['https://docs.opencv.org/4.12.0/dc/d84/group__core__basic.html#ga8af2ae1e077644d1dd232d29d988b79aac4f6db46662589f21d34d4abafdf8fb7',1,'MAT_VECTOR(Global Namespace)']]]
+];
